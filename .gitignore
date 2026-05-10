@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Playwright persistent state (contains login cookies — NEVER commit)
+.playwright/
+state.json
+storage_state.json
+
+# Captured raw payloads from marketplace portals — local only
+data/raw/
+*.har
+
+# Built outputs
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.xlsx
+!data/processed/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
