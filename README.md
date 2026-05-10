@@ -3,6 +3,12 @@
 Toolkit for collecting, normalizing, and comparing seller fees across Indian
 marketplaces (Flipkart first; Amazon and Meesho stubs in place).
 
+> **New here? Don't know Python?** Read
+> **[GETTING_STARTED_WINDOWS.md](GETTING_STARTED_WINDOWS.md)** instead — it
+> walks you through everything (install Python, double-click `setup.bat`,
+> double-click `run.bat`, use the web UI). The rest of this README is for
+> developers / advanced users who prefer the command line.
+
 ## Before you run anything — read this
 
 Automated access to seller portals (Flipkart Seller Hub, Amazon Seller
@@ -47,7 +53,23 @@ playwright install chromium
 cp .env.example .env       # edit if you want to override paths
 ```
 
-## Usage
+## Two ways to use it
+
+### A. Streamlit web UI (easiest)
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Opens a browser tab with four pages: **Capture → Parse → View → Benchmark**.
+Same pipeline as the CLI, just point-and-click. See
+[GETTING_STARTED_WINDOWS.md](GETTING_STARTED_WINDOWS.md) for a non-technical
+walkthrough including Python installation, double-clickable `setup.bat` /
+`run.bat` launchers, and a section on how the (lack of) login storage works.
+
+### B. CLI
+
+## CLI usage
 
 ### 1. Capture Flipkart rate cards (shadow mode — recommended first run)
 
